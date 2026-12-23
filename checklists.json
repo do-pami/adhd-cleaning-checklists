@@ -1,0 +1,78 @@
+{
+  "kitchen": {
+    "low": [
+      "Put dishes into one place",
+      "Wipe one visible counter",
+      "Throw away obvious trash"
+    ],
+    "medium": [
+      "Load or unload the dishwasher",
+      "Clear counters by category",
+      "Wipe sink and stove area",
+      "Take trash out if full"
+    ],
+    "high": [
+      "Reset counters and sink",
+      "Sweep or vacuum the floor",
+      "Check fridge for expired food",
+      "Start one deeper clean task"
+    ]
+  },
+  "bathroom": {
+    "low": [
+      "Put laundry in one pile",
+      "Clear the sink edge",
+      "Replace toilet paper if needed"
+    ],
+    "medium": [
+      "Wipe sink and mirror",
+      "Spray and wipe toilet surfaces",
+      "Gather empty bottles",
+      "Shake or replace bath mat"
+    ],
+    "high": [
+      "Clean sink, toilet, and mirror",
+      "Scrub shower touch points",
+      "Mop or wipe the floor",
+      "Restock basics"
+    ]
+  },
+  "bedroom": {
+    "low": [
+      "Make the bed badly but done",
+      "Put trash in one bag",
+      "Move dishes out of the room"
+    ],
+    "medium": [
+      "Clear one surface",
+      "Put clothes into laundry or storage",
+      "Reset bedside table",
+      "Open the window for two minutes"
+    ],
+    "high": [
+      "Change sheets",
+      "Vacuum visible floor",
+      "Sort laundry by next action",
+      "Reset surfaces"
+    ]
+  },
+  "living-room": {
+    "low": [
+      "Collect cups and plates",
+      "Put obvious trash in a bag",
+      "Fold one blanket"
+    ],
+    "medium": [
+      "Clear the coffee table",
+      "Reset seating area",
+      "Gather items that belong elsewhere",
+      "Vacuum high-traffic area"
+    ],
+    "high": [
+      "Vacuum or sweep the room",
+      "Dust visible surfaces",
+      "Reset shared clutter zones",
+      "Prepare one basket for misplaced items"
+    ]
+  }
+}
